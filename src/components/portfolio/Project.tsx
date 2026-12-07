@@ -1,9 +1,9 @@
 import { ArrowUpRight, Plus, Users } from "lucide-react";
 import type { ReactNode } from "react";
-import accessDomino from "@/assets/access-domino.png.asset.json";
-import flower from "@/assets/flower.jpg.asset.json";
-import operationBlackout from "@/assets/operation-blackout.png.asset.json";
-import phishGuard from "@/assets/phishguard-ai.png.asset.json";
+import accessDomino from "@/assets/access-domino.png";
+import flower from "@/assets/flower.jpg";
+import operationBlackout from "@/assets/operation-blackout.png";
+import phishGuard from "@/assets/phishguard-ai.png";
 import { Reveal, SectionLabel } from "./Reveal";
 
 function ProjectDetails({ label, children }: { label: string; children: ReactNode }) {
@@ -71,7 +71,7 @@ export function Project() {
           <div className="group relative overflow-hidden rounded-sm border border-input bg-card p-2 md:p-3">
             <ScreenDots />
             <div className="overflow-hidden">
-              <img src={flower.url} alt="Preview of the Interactive Flower Garden website" loading="lazy" className="img-reveal aspect-[16/10] w-full object-cover transition-transform duration-[1.6s] group-hover:scale-105" />
+              <img src={flower} alt="Preview of the Interactive Flower Garden website" loading="lazy" className="img-reveal aspect-[16/10] w-full object-cover transition-transform duration-[1.6s] group-hover:scale-105" />
             </div>
           </div>
         </Reveal>
@@ -96,7 +96,7 @@ export function Project() {
                 <ScreenDots />
                 <div className="overflow-hidden">
                   <img
-                    src={operationBlackout.url}
+                    src={operationBlackout}
                     alt="Operation BLACKOUT mission briefing and four-room target systems interface"
                     loading="lazy"
                     className="img-reveal aspect-[1.4] w-full object-cover transition-transform duration-[1.6s] group-hover:scale-[1.03]"
@@ -152,7 +152,7 @@ export function Project() {
                 <ScreenDots />
                 <div className="overflow-hidden">
                   <img
-                    src={phishGuard.url}
+                    src={phishGuard}
                     alt="PhishGuard AI landing page with email analysis and phishing threat indicators"
                     loading="lazy"
                     className="img-reveal aspect-[2.28] w-full object-cover transition-transform duration-[1.6s] group-hover:scale-[1.03]"
@@ -196,7 +196,7 @@ export function Project() {
               <ScreenDots />
               <div className="overflow-hidden">
                 <img
-                  src={accessDomino.url}
+                  src={accessDomino}
                   alt="Access Domino security dashboard showing identity graphs, risk trends, alerts and endpoint activity"
                   loading="lazy"
                   className="img-reveal aspect-video w-full object-cover transition-transform duration-[1.6s] group-hover:scale-[1.02]"
