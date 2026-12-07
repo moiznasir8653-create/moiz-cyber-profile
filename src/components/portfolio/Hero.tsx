@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import hero from "@/assets/hero.jpg.asset.json";
+import hero from "@/assets/hero.jpg";
 
 export function Hero() {
   const imgRef = useRef<HTMLDivElement>(null);
@@ -16,7 +16,7 @@ export function Hero() {
     <section id="home" className="relative overflow-hidden border-b border-border pt-16 md:pt-20">
       <div ref={imgRef} className="absolute inset-0 will-change-transform">
         <div className="absolute inset-y-0 right-0 w-full overflow-hidden md:w-[62%]">
-          <img src={hero.url} alt="" aria-hidden="true" fetchPriority="high" className="anim-zoom h-full w-full object-cover object-center opacity-60 md:opacity-100" />
+          <img src={hero} alt="" aria-hidden="true" fetchPriority="high" className="anim-zoom h-full w-full object-cover object-center opacity-60 md:opacity-100" />
           <div className="absolute inset-0 bg-linear-to-r from-background via-background/40 to-transparent" />
           <div className="absolute inset-0 bg-linear-to-t from-background via-transparent to-background/60" />
         </div>

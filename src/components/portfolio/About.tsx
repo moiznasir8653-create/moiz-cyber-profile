@@ -1,5 +1,5 @@
 import { ArrowRight, Code2, FileCode, Braces, Terminal } from "lucide-react";
-import server from "@/assets/server.jpg.asset.json";
+import server from "@/assets/server.jpg";
 import { Reveal, SectionLabel } from "./Reveal";
 
 const SKILLS = [
@@ -15,7 +15,7 @@ export function About() {
       <div className="mx-auto grid max-w-[1440px] gap-12 px-5 py-20 md:px-12 lg:grid-cols-[1fr_1.1fr_0.8fr] lg:gap-14 lg:py-24">
         <Reveal>
           <figure className="relative overflow-hidden border border-input">
-            <img src={server.url} alt="Dark server room corridor lined with racks" loading="lazy" className="img-reveal aspect-[5/3] w-full object-cover" />
+            <img src={server} alt="Dark server room corridor lined with racks" loading="lazy" className="img-reveal aspect-[5/3] w-full object-cover" />
             <figcaption className="absolute bottom-4 left-4 flex items-center gap-3 font-mono text-[10px] leading-4 text-foreground/80">
               <span className="text-lg">+</span><span>33.6844° N<br />73.0479° E</span>
             </figcaption>
